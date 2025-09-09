@@ -1,0 +1,46 @@
+# RAG Build System - Python Dependencies
+# Medical Diagnostic RAG System with FAISS and SentenceTransformers
+
+# Core ML/AI Libraries
+torch>=2.0.0
+torchvision>=0.15.0
+numpy>=1.23.5,<2.0.0
+scipy>=1.9.0
+
+# Vector Database and Search
+faiss-gpu>=1.7.0
+sentence-transformers>=2.2.0
+
+# Data Processing
+pandas>=1.5.0
+pyyaml>=6.0
+tqdm>=4.64.0
+
+# Text Processing and NLP
+transformers>=4.20.0
+huggingface-hub>=0.15.0
+tokenizers>=0.13.0
+
+# Cross-encoder for re-ranking (optional)
+cross-encoder>=2.2.0
+
+# Utilities
+pathlib2>=2.3.0
+argparse
+json5>=0.9.0
+
+# Development and Testing (optional)
+pytest>=7.0.0
+pytest-cov>=4.0.0
+black>=22.0.0
+flake8>=5.0.0
+
+# Jupyter Notebook (optional)
+jupyter>=1.0.0
+ipykernel>=6.0.0
+
+# Logging and Monitoring
+loguru>=0.6.0
+
+# Memory optimization
+psutil>=5.9.0
